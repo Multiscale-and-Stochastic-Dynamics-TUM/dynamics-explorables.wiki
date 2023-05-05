@@ -15,3 +15,4 @@ Everything you need to add new posts, change the design of the website, implemen
 ## Frameworks
 - [[Hugo]]
 - [[Plotly]]
+- [[Streamlit]]
