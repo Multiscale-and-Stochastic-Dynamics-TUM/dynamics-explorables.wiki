@@ -1,11 +1,12 @@
 > 📝 The explanations here and the bash commands assume that you are in the `dynamics-explorables/dynamics-explorables` folder as this is the Hugo root folder.
-All explorables should be located in the folder `content/posts`. It is best to create a new file with Hugo as it will use a template and auto-insert YAML. To create a file with the name "my-very-own-explorable", do
+
+All explorables should be located a subfolder of `content/posts`, for example, `content/posts/Basics`. Creating a post directly in `content/posts` and not in a subfolder can cause errors! It is best to create a new file with Hugo as it will use a template and auto-insert YAML. To create a file with the name "my-very-own-explorable" in the Basics category, do
 
 ```bash
-hugo new posts/my-very-own-explorable.md
+hugo new posts/Basics/my-very-own-explorable.md
 ```
 
-This will create a new post with the title "My very own explorable" in the `content/posts` folder. Note that this is a Markdown file: you can use typical Markdown for bold text, italics, code, links and so on.
+This will create a new post with the title "My very own explorable" in the `content/posts/Basic` folder. Note that this is a Markdown file: you can use typical Markdown for bold text, italics, code, links and so on. The name of the file should be written in `kebab-case` as the name of the file is parsed to create the title automatically.
 
 ## How to include a Plotly div
 
@@ -23,9 +24,7 @@ Create a new Javascript file in `/assets/js`. Let's say you name it `my_script.j
 
 ```
 ---
-title: "My very own explorable"
-date: 2023-04-01T20:06:16+02:00
-draft: false
+# ... other YAML properties ...
 js: "my_script"
 ---
 ```
