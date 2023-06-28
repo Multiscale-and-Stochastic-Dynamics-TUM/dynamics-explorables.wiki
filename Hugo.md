@@ -6,9 +6,9 @@ It has two big advantages over writing plain HTML. First, it allows using Markdo
 
 ## Useful documentation
 
-- [[Install](https://gohugo.io/installation/)](https://gohugo.io/installation/)
-- [[Quick start](https://gohugo.io/getting-started/quick-start/)](https://gohugo.io/getting-started/quick-start/)
-- [[Directory structure](https://gohugo.io/getting-started/directory-structure/)](https://gohugo.io/getting-started/directory-structure/)
+- [Install](https://gohugo.io/installation/)
+- [Quick start](https://gohugo.io/getting-started/quick-start/)
+- [Directory structure](https://gohugo.io/getting-started/directory-structure/)
 
 ## Books
 
