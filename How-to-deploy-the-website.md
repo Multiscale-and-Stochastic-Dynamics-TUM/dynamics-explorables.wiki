@@ -7,5 +7,7 @@ To change the domain name from the default one, go to Settings → Pages → Cus
 
 <img src="https://github.com/Multiscale-and-Stochastic-Dynamics-TUM/dynamics-explorables/assets/49677250/9f5e0c0b-31e1-4472-9220-86691c3e0e68" width=600 />
 
+After a few minutes, the website will be automatically deployed on the new domain. 
+
 ### (Advanced) How to tweak the deployment process
-To change anything in the way the website is deployed, change the YAML file at `.github/workflows/hugo.yml`. 
+To change anything in the way the website is deployed, change the YAML file at `.github/workflows/hugo.yml`. Refer to the Hugo documentation for any details. 
