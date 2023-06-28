@@ -6,6 +6,19 @@ hugo new posts/Basics/my-very-own-explorable.md
 
 This will create a new post with the title "My very own explorable" in the `content/posts/Basic` folder. Note that this is a Markdown file: you can use typical Markdown for bold text, italics, code, links and so on. The name of the file should be written in `kebab-case` as the name of the file is parsed to create the title automatically.
 
+The YAML contains some additional useful properties. 
+
+* `date`: creation date, used to sort the post in the archive
+* `draft`: if true, the post will not be displayed in production
+* `keywords`: a list of keywords which is used to find related content, which is displayed in the bottom of the page
+* `cover`: an image which is shown as the cover of the post. A good place for copyright-free images is [Unsplash](https://unsplash.com/).
+   * `image`: a URL to an image or a local path
+   * `alt`: text, which is shown if the image cannot be loaded. It is also important for accessibility, as it is used by screen-readers to help visually impaired readers.  
+   * `caption`: text, displayed under the image. This is a good place for the attribution. 
+* `featured`: if true, the explorable will be displayed on the main page in the "featured" section
+
+To change the template that is used to create new posts, edit the file `archetypes/posts.md`. 
+
 ## How to include a Plotly plot
 
 To include a Plotly div, use a Plotly [shortcode](https://gohugo.io/content-management/shortcodes/). In your Markdown file, write:
