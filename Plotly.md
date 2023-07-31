@@ -1,4 +1,4 @@
-Plotly is a library which draws interactive plots in web. We are using it to draw almost everything, that needs to be drawn. 
+Plotly is a library which draws interactive plots in web. We are using it to draw almost everything that needs to be drawn. 
 
 Plotly is available in many languages (Python, R, Julia, ...), but we are using the Javascript version. The API is slightly different between different languages, so if you are googling for anything Plotly-related, it is important to specify that you are using the Javascript version.
 
@@ -58,7 +58,7 @@ let data = [
 Plotly.newPlot('myDiv', data);
 ```
 
-Each entry in the `data` vector corresponds to what would be one invocation of a plotting function in Matplotlib. In Plotly's lingo, those entries are called **traces**. In addition to data, traces also set the properties of the plot, in our case, the line color. The type of the plot is set through the `type` parameter; if you don't specify it, Plotly will make an educated guess.
+Each entry in the `data` vector corresponds to what would be one invocation of a plotting function in Matplotlib. In Plotly's lingo, those entries are called **traces**. In addition to data, traces also set the properties of the plot, in our case, the line color. The type of the plot is set through the `type` parameter; if you don't specify it, Plotly will make an educated guess. Line plots and scatter plots belong to the same plot type in Plotly called `scatter`, and the `mode` parameter specifies, that you want only lines or only markers. 
 
 Now, say you want to add another orange line to plot `cos(x) + sin(x)`. Plotly provides a range of functions to modify existing plots by changing their `data` or `layout`. To add another line, use `addTraces`:
 ```
@@ -73,16 +73,24 @@ This extends the `data` vector so that it now contains three elements. Warning: 
 
 On the other side, maybe you want to add data to an existing trace, for example, to draw an animation. This can be done using `extendTraces`:
 
-TODO
+TODO: example
+TODO: explain why we are passing a vector of vectors as data (because it is possible to update multiple traces with this function)
+TODO: the index of a trace is important
+
+Similar functions exist to remove traces, change the layout and so on. See the (function reference)[https://plotly.com/javascript/plotlyjs-function-reference] for a full description.
 
 # Known issues & tricky things
 ## Plotly modifies the objects you give it!
 
-doing 
+Doing 
+```
 Plotly.newPlot('test', traces);
+```
 is not ok and any calls to `addTraces` will modify `traces`, but doing 
+```
 Plotly.newPlot('test', [trace1]);
-is ok. 
+```
+is ok and will not modify anything. Hopefully.
 
 ## Animations take O(N^2) memory
 
