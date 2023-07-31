@@ -1,0 +1,2 @@
+- Night mode is not always working with plots
+- Some plots might look weird on mobile
