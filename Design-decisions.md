@@ -56,7 +56,7 @@ The JavaScript files are split into two categories.
 
 Files directly related to posts are located in `/assets/js/`. There is a one-to-one mapping between an explorable and a JavaScript file. Those files manage the widgets, the simulations, and everything there is to do. Because of how Hugo works, it is not possible to have the Markdown files and the corresponding JavaScript files in the same place. To link the JavaScript file `/assets/js/my-explorable.js` to a post, set the YAML property `js: my-explorable` in the Markdown file. 
 
-Files with reusable functions located in `/assets/js/modules/`. Those files provide some common components which can be used by multiple explorables. For example, `/assets/js/modules/simulation/ode_solver.js` implements an ODE solver. Those files can be imported like this:
+Files with reusable functions are located in `/assets/js/modules/`. Those files provide some common components which can be used by multiple explorables. For example, `/assets/js/modules/simulation/ode_solver.js` implements an ODE solver. Those files can be imported like this:
 ```js
 import {solve_ode} from './modules/simulation/ode_solver';
 ```
