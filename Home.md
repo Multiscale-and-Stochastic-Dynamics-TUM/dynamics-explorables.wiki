@@ -11,7 +11,7 @@ Everything you need to add new posts, change the design of the website, implemen
 ## General notes
 - [[Design decisions]]
 - [[Git workflows]]
-- [[Known issues]]
+- [[Issues & future work]]
 
 ## Frameworks
 - [[Hugo]]
