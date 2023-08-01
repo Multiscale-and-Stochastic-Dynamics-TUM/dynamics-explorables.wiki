@@ -6,7 +6,7 @@
 ## General notes
 - [[Design decisions]]
 - [[Git workflows]]
-- [[Known issues]]
+- [[Known issues & future work]]
 
 ## Frameworks
 - [[Hugo]]
