@@ -33,6 +33,7 @@
 
 ## Lorenz attractor
 - Needs more text to become an actual explorable, the widget right now is just for demo purposes
+- Set `uirevision` to not change the layout when the plot updates [docs](https://plotly.com/javascript/uirevision/)
 
 
 
