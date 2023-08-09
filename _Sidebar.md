@@ -8,6 +8,11 @@
 - [[Git workflows]]
 - [[Known issues & future work]]
 
+## Tools & features
+- [[Bibliography]]
+- [[Colors]]
+- [[Subplots]]
+
 ## Frameworks
 - [[Hugo]]
 - [[Plotly]]
