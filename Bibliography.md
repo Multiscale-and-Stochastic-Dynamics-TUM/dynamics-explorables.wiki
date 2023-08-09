@@ -6,3 +6,5 @@ bibFile: static/bibliography.json
 ```
 
 To add new literature to the bibliography file, save it to your citation management software and export the item as CSL-JSON. Then, append the JSON to the `bibliography.json`. 
+
+The custom CSS file for hugo-cite is located at `themes/papermod/assets/css/extended/hugo-cite.css`. 
