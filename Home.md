@@ -16,7 +16,7 @@ Everything you need to add new posts, change the design of the website, implemen
 ## Tools & features
 Cool things that we implemented for the website (or took from somewhere else ^^).
 - [[Bibliography]]
-- [[Dark mode]]
+- [[Colors]]
 - [[Subplots]]
 
 ## Frameworks
