@@ -1,10 +1,9 @@
 # Design
 ## Mobile
-- Set everywhere `config = {responsive: true}` so that the plots scale when the window size is changed
 - Multi-line slider labels don't look good (like the slider for the starting position in Poincare map)
 
 ## Night mode
-- Background of the plots doesn't work on mobile. It is possible to fix it by making the background transparent (setting `paper_bgcolor: '#ffffff00'` and `plot_bgcolor: '#ffffff00'` in the layout), but then it might mess up other colors like the colors of the axes.
+- If one switches the page from light mode to dark mode (or vice versa), the CSS colors picked by `getCSSColor` in code don't change. They only change on the update of the page. 
 
 ## Misc.
 - Use theme colors from the `theme-vars.css` file for all Plotly plots
@@ -24,6 +23,8 @@
 - Don't use Plotly-based subplots, use the `cols` setting in the Plotly shortcut instead. 
 
 ## Poincaré map
+- Second plot is not working
+- Remove old code for the last figure
 - The image with the car doesn't look very good on mobile
 - Don't use Plotly-based subplots, use the `cols` setting in the Plotly shortcut instead. 
 
