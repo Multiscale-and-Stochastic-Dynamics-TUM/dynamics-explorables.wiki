@@ -16,6 +16,7 @@ The YAML contains some additional useful properties.
    * `alt`: text, which is shown if the image cannot be loaded. It is also important for accessibility, as it is used by screen-readers to help visually impaired readers.  
    * `caption`: text, displayed under the image. This is a good place for the attribution. 
 * `featured`: if true, the explorable will be displayed on the main page in the "featured" section
+* `bibFile`: sets the path to the bibliography file. You probably don't want to change this. 
 
 To change the template that is used to create new posts, edit the file `archetypes/posts.md`. 
 
