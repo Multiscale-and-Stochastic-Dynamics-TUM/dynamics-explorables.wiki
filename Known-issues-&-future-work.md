@@ -5,9 +5,6 @@
 ## Night mode
 - If one switches the page from light mode to dark mode (or vice versa), the CSS colors picked by `getCSSColor` in code don't change. They only change on the update of the page. 
 
-## Misc.
-- Use theme colors from the `theme-vars.css` file for all Plotly plots
-
 # Individual posts
 ## Introduction
 - Maybe rewrite to make the text less mathy, this should be a gentle introduction
