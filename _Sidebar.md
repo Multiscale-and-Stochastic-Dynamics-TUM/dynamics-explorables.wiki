@@ -11,7 +11,6 @@
 ## Tools & features
 - [[Bibliography]]
 - [[Colors]]
-- [[Subplots]]
 
 ## Frameworks
 - [[Hugo]]
