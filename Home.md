@@ -17,7 +17,6 @@ Everything you need to add new posts, change the design of the website, implemen
 Cool things that we implemented for the website (or took from somewhere else ^^).
 - [[Bibliography]]
 - [[Colors]]
-- [[Subplots]]
 
 ## Frameworks
 Our notes on the common frameworks that we used.
