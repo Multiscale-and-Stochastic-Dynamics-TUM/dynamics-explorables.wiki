@@ -6,6 +6,7 @@ Everything you need to add new posts, change the design of the website, implemen
 ## General notes
 - [[Design decisions]]
 - [[Git workflows]]
+- [[Checklist for new posts]]
 - [[Known issues & future work]]
 
 ## Tutorials
