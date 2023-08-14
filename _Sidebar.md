@@ -6,6 +6,7 @@
 ## General notes
 - [[Design decisions]]
 - [[Git workflows]]
+- [[Checklist for new posts]]
 - [[Known issues & future work]]
 
 ## Tools & features
