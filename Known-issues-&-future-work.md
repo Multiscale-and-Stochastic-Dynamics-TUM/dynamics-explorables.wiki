@@ -1,6 +1,6 @@
 # Design
 ## Mobile
-- Multi-line slider labels don't look good (like the slider for the starting position in Poincare map)
+- Multi-line slider labels don't look good
 
 ## Night mode
 - If one switches the page from light mode to dark mode (or vice versa), the CSS colors picked by `getCSSColor` in code don't change. They only change on the update of the page. 
@@ -17,12 +17,6 @@
 - It is possible to click on "draw interval" and "draw preimage" without setting any input
 
 ## Hopf
-- Don't use Plotly-based subplots, use the `cols` setting in the Plotly shortcut instead. 
-
-## Poincaré map
-- Second plot is not working
-- Remove old code for the last figure
-- The image with the car doesn't look very good on mobile
 - Don't use Plotly-based subplots, use the `cols` setting in the Plotly shortcut instead. 
 
 ## Arnold's cat
